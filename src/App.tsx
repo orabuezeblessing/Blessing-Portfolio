@@ -25,7 +25,7 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-[300px_1fr] gap-12 items-end">
             <div className="aspect-[3/4] bg-ink/5 ring-1 ring-ink/5 overflow-hidden shadow-2xl">
               <img 
-                src="/api/artifacts/input_file_0.png" 
+                src="/Gemini_Generated_Image_b3x7v3b3x7v3b3x7.png"
                 alt="Blessing Orabueze" 
                 className="w-full h-full object-cover transition-transform duration-1000 hover:scale-105"
                 referrerPolicy="no-referrer"
@@ -53,22 +53,27 @@ export default function App() {
           >
             <div className="space-y-6">
               <p className="text-xl leading-relaxed font-light opacity-80 text-ink">
-                I am a Data Analyst dedicated to human-readable insights. My work bridges the gap between complex statistical modeling and intuitive decision-making, using SQL, R, and bespoke visualizations to tell the story behind the numbers.
+                I'm a Data Analyst who designs and executes end-to-end analytical workflows — from data ingestion and cleaning through EDA, statistical modelling, and business-insight delivery. I solve real-world problems across e-commerce, retail, and finance with Python, SQL, and Power BI, while actively expanding into machine learning and GenAI.
               </p>
               <div className="flex gap-4">
-                <button className="bg-ink text-bg-base px-8 py-3 font-serif italic text-lg hover:bg-accent transition-colors">
-                  Download CV
-                </button>
+                <a
+                  href="https://analytical-blessing.netlify.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="bg-ink text-bg-base px-8 py-3 font-serif italic text-lg hover:bg-accent transition-colors"
+                >
+                  View Portfolio
+                </a>
               </div>
             </div>
             <div className="space-y-8">
               <div className="flex justify-between items-end border-b border-line pb-2">
-                <span className="caption">Experience</span>
-                <span className="font-serif italic text-2xl text-ink">06 Years</span>
+                <span className="caption">Focus</span>
+                <span className="font-serif italic text-2xl text-ink">Data Science & ML</span>
               </div>
               <div className="flex justify-between items-end border-b border-line pb-2">
-                <span className="caption">Focus</span>
-                <span className="font-serif italic text-2xl text-ink">Operational Insights</span>
+                <span className="caption">Based in</span>
+                <span className="font-serif italic text-2xl text-ink">Lagos, NG</span>
               </div>
             </div>
           </motion.div>
@@ -117,17 +122,21 @@ export default function App() {
               <span className="caption text-bg-base/40">Inquiries</span>
               <h2 className="text-5xl md:text-7xl font-serif italic leading-tight">Start a conversation about <br/> your next project.</h2>
             </div>
-            <button className="px-10 py-4 border border-bg-base/20 hover:bg-bg-base hover:text-ink transition-all duration-500 font-serif italic text-xl">
+            <a
+              href="mailto:blessing.orab@gmail.com"
+              className="px-10 py-4 border border-bg-base/20 hover:bg-bg-base hover:text-ink transition-all duration-500 font-serif italic text-xl"
+            >
               Get in touch
-            </button>
+            </a>
           </section>
       </main>
 
       <footer className="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center border-t border-line bg-bg-base text-ink/40 caption gap-4">
         <div>© Blessing Orabueze / 2026</div>
         <div className="flex gap-8">
-          <a href="#" className="hover:text-ink transition-colors uppercase tracking-widest text-[9px]">LinkedIn</a>
-          <a href="#" className="hover:text-ink transition-colors uppercase tracking-widest text-[9px]">GitHub</a>
+          <a href="https://analytical-blessing.netlify.app/" target="_blank" rel="noreferrer" className="hover:text-ink transition-colors uppercase tracking-widest text-[9px]">Portfolio</a>
+          <a href="https://shorturl.at/7GlEq" target="_blank" rel="noreferrer" className="hover:text-ink transition-colors uppercase tracking-widest text-[9px]">LinkedIn</a>
+          <a href="mailto:blessing.orab@gmail.com" className="hover:text-ink transition-colors uppercase tracking-widest text-[9px]">Email</a>
         </div>
       </footer>
     </div>

@@ -10,51 +10,51 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     id: "01",
-    title: "Data Prof. Survey Dashboard",
-    type: "Visualization",
-    description: "An end-to-end Power BI dashboard analyzing global data professional survey results, featuring sentiment analysis and salary trends.",
-    tags: ["Power BI", "Data Cleaning", "DAX"],
+    title: "E-Commerce Sales Analysis & Forecasting",
+    type: "Data Science",
+    description: "Analysed 6 months of Zempaa Stores e-commerce data — customer purchasing patterns, seasonal trends, and product performance — using Python and SQL across the full data science pipeline. Recommendations guided pricing, inventory planning, and targeted promotions.",
+    tags: ["Python", "SQL", "Forecasting"],
     metrics: [
-      { label: "Surveys Analyzed", value: "6.4k" },
-      { label: "Insights Generated", value: "12" }
+      { label: "Revenue Uplift", value: "+12%" },
+      { label: "Data Window", value: "6 Mo" }
     ]
   },
   {
     id: "02",
-    title: "SQL Cleaning Pipeline",
-    type: "Data Engineering",
-    description: "Comprehensive SQL transformation scripts for sanitizing raw residential property data, improving data integrity for nested records.",
-    tags: ["SQL", "Data Cleaning", "PostgreSQL"],
+    title: "Data Professional Survey Dashboard",
+    type: "Business Intelligence",
+    description: "Built an end-to-end Power BI solution on 600 data analyst job applications — applying DAX, Power Query, and statistical methods to surface insights on skills, experience, and hiring trends. Fully documented and reproducible.",
+    tags: ["Power BI", "DAX", "Power Query"],
     metrics: [
-      { label: "Records Processed", value: "1.2M" },
-      { label: "Schema Stability", value: "100%" }
+      { label: "Applications Analysed", value: "600" },
+      { label: "Reproducible", value: "100%" }
     ]
   },
   {
     id: "03",
-    title: "Power BI Case Studies",
-    type: "Business Intelligence",
-    description: "A collection of interactive reports focusing on retail sales performance and manufacturing supply chain bottlenecks.",
-    tags: ["Power BI", "Excel", "Data Modeling"],
+    title: "Inventory Optimisation & Automated Reporting",
+    type: "Predictive Analytics",
+    description: "Designed and deployed predictive and forecasting pipelines to optimise inventory at Zempaa Stores, and built automated Power BI/Excel dashboards that gave executives real-time visibility into sales and stock.",
+    tags: ["Python", "Power BI", "Forecasting"],
     metrics: [
-      { label: "Dashboard Count", value: "15+" },
-      { label: "Performance Gain", value: "+22%" }
+      { label: "Stock Waste Cut", value: "20%" },
+      { label: "Reporting Time", value: "-40%" }
     ]
   }
 ];
 
 export const SKILLS = [
-  { category: "Core Technologies", items: ["SQL (T-SQL, PostgreSQL)", "R Programming", "Python (Pandas)", "Excel (Advanced)"] },
-  { category: "Visual Analytics", items: ["Power BI (DAX, M)", "Tableau", "Chart.js", "D3.js"] },
-  { category: "Methodologies", items: ["Data Cleaning", "Statistical Modeling", "A/B Testing", "ETL Pipelines"] },
-  { category: "Soft Skills", items: ["Critical Thinking", "Technical Reporting", "Stakeholder Mgmt"] }
+  { category: "Python", items: ["pandas", "numpy", "scipy", "scikit-learn", "statsmodels"] },
+  { category: "SQL & Databases", items: ["Querying", "Data Manipulation", "Relational Databases"] },
+  { category: "Statistics", items: ["Regression", "Forecasting", "Hypothesis Testing"] },
+  { category: "Machine Learning", items: ["Supervised / Unsupervised", "Feature Engineering", "Pipelines"] },
+  { category: "Visualisation", items: ["Power BI", "Matplotlib", "Seaborn", "Excel"] },
+  { category: "Soft Skills", items: ["Teamwork", "Communication", "Critical Thinking", "Collaboration"] }
 ];
 
+// Real, resume-backed impact (% improvement) delivered across recent projects.
 export const VIZ_DATA = [
-  { name: 'Jan', value: 400 },
-  { name: 'Feb', value: 300 },
-  { name: 'Mar', value: 600 },
-  { name: 'Apr', value: 800 },
-  { name: 'May', value: 500 },
-  { name: 'Jun', value: 900 },
+  { name: 'Revenue', value: 12 },
+  { name: 'Inventory', value: 20 },
+  { name: 'Reporting', value: 40 },
 ];
